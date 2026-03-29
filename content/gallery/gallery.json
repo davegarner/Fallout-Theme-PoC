@@ -1,0 +1,37 @@
+[
+  {
+    "id": "vault-poster",
+    "title": "Vault Poster",
+    "kind": "image",
+    "src": "/assets/img/gallery/gallery-1.png",
+    "thumbnail": "/assets/img/gallery/gallery-1.png",
+    "summary": "Poster-style mockup for the terminal project landing screen.",
+    "details": "Stored as a standard PNG under /assets/img/gallery."
+  },
+  {
+    "id": "command-deck",
+    "title": "Command Deck",
+    "kind": "image",
+    "src": "/assets/img/gallery/gallery-2.png",
+    "thumbnail": "/assets/img/gallery/gallery-2.png",
+    "summary": "Illustrative command deck screen with CRT-style framing.",
+    "details": "The green tint effect is enhanced with CSS filters in the gallery grid."
+  },
+  {
+    "id": "survey-drone",
+    "title": "Survey Drone",
+    "kind": "image",
+    "src": "/assets/img/gallery/gallery-3.png",
+    "thumbnail": "/assets/img/gallery/gallery-3.png",
+    "summary": "Concept image for a drone telemetry screen and field diagnostics panel.",
+    "details": "You can replace these placeholders with real screenshots or concept art."
+  },
+  {
+    "id": "ascii-signal-totem",
+    "title": "ASCII Signal Totem",
+    "kind": "ascii",
+    "summary": "Embedded ASCII art entry rendered from Markdown.",
+    "preview": "           _\n       _.-'_'-.\n    .-'  _   _  '-.\n   /    (o) (o)    \\\n  |  .-.  ___  .-.  |",
+    "markdown": "/content/gallery/ascii-signal-totem.md"
+  }
+]

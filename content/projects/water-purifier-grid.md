@@ -1,0 +1,45 @@
+# Water Purifier Grid
+
+**Status:** active  
+**Owner:** Systems Group  
+**Record ID:** `water-purifier-grid`
+
+## Objective
+
+Water Purifier Grid is part of the terminal demo archive. This sample entry shows how you can maintain project details in Markdown and render them inside a terminal-style modal.
+
+## Scope
+
+- Define objectives and current status.
+- Track notable milestones.
+- Provide references, checklists, and structured notes.
+
+## Milestones
+
+1. Archive entry created.
+2. Metadata added to `projects.json`.
+3. Record verified in modal view.
+
+## Risk / Notes
+
+> This is placeholder content. Replace it with your own project information when ready.
+
+### Sample command
+
+```powershell
+Get-ChildItem C:\inetpub\wwwroot -Recurse | Measure-Object
+```
+
+### Status matrix
+
+| Area | Value |
+|---|---|
+| Progress | active |
+| Tags | utilities, resilience, field |
+| Modal ready | Yes |
+
+### Next steps
+
+- Update the summary in JSON.
+- Expand the Markdown body.
+- Link related downloads or gallery entries if needed.

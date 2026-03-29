@@ -1,0 +1,132 @@
+[
+  {
+    "id": "reactor-retrofit",
+    "title": "Reactor Retrofit",
+    "date": "2026-02-11",
+    "summary": "Reactor Retrofit is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "power",
+      "infrastructure",
+      "safety"
+    ],
+    "status": "active",
+    "file": "/content/projects/reactor-retrofit.md"
+  },
+  {
+    "id": "signal-relay-overhaul",
+    "title": "Signal Relay Overhaul",
+    "date": "2026-02-12",
+    "summary": "Signal Relay Overhaul is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "communications",
+      "network",
+      "rf"
+    ],
+    "status": "planned",
+    "file": "/content/projects/signal-relay-overhaul.md"
+  },
+  {
+    "id": "archive-console-refresh",
+    "title": "Archive Console Refresh",
+    "date": "2026-02-13",
+    "summary": "Archive Console Refresh is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "ui",
+      "ux",
+      "markdown"
+    ],
+    "status": "completed",
+    "file": "/content/projects/archive-console-refresh.md"
+  },
+  {
+    "id": "water-purifier-grid",
+    "title": "Water Purifier Grid",
+    "date": "2026-02-14",
+    "summary": "Water Purifier Grid is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "utilities",
+      "resilience",
+      "field"
+    ],
+    "status": "active",
+    "file": "/content/projects/water-purifier-grid.md"
+  },
+  {
+    "id": "outer-gate-sensors",
+    "title": "Outer Gate Sensors",
+    "date": "2026-02-15",
+    "summary": "Outer Gate Sensors is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "security",
+      "sensors",
+      "iot"
+    ],
+    "status": "planned",
+    "file": "/content/projects/outer-gate-sensors.md"
+  },
+  {
+    "id": "drone-survey-kit",
+    "title": "Drone Survey Kit",
+    "date": "2026-02-16",
+    "summary": "Drone Survey Kit is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "mapping",
+      "drones",
+      "telemetry"
+    ],
+    "status": "active",
+    "file": "/content/projects/drone-survey-kit.md"
+  },
+  {
+    "id": "greenhouse-lighting-array",
+    "title": "Greenhouse Lighting Array",
+    "date": "2026-02-17",
+    "summary": "Greenhouse Lighting Array is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "agriculture",
+      "energy",
+      "led"
+    ],
+    "status": "completed",
+    "file": "/content/projects/greenhouse-lighting-array.md"
+  },
+  {
+    "id": "medical-bay-index",
+    "title": "Medical Bay Index",
+    "date": "2026-02-18",
+    "summary": "Medical Bay Index is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "records",
+      "workflow",
+      "health"
+    ],
+    "status": "active",
+    "file": "/content/projects/medical-bay-index.md"
+  },
+  {
+    "id": "workbench-inventory-engine",
+    "title": "Workbench Inventory Engine",
+    "date": "2026-02-19",
+    "summary": "Workbench Inventory Engine is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "inventory",
+      "automation",
+      "ops"
+    ],
+    "status": "planned",
+    "file": "/content/projects/workbench-inventory-engine.md"
+  },
+  {
+    "id": "shelter-audio-restoration",
+    "title": "Shelter Audio Restoration",
+    "date": "2026-02-20",
+    "summary": "Shelter Audio Restoration is a sample project record demonstrating Markdown rendering, metadata display, and deep-link modal navigation.",
+    "tags": [
+      "audio",
+      "restoration",
+      "media"
+    ],
+    "status": "completed",
+    "file": "/content/projects/shelter-audio-restoration.md"
+  }
+]
