@@ -10,6 +10,7 @@ This build is designed to be hosted as a **static HTML site** on **IIS 10** at t
 - Keep content easy to edit using Markdown and JSON.
 - Share common layout fragments across all pages.
 - Work smoothly on desktop and mobile browsers.
+- Provide a **local client-side search** across all content.
 
 ## Editing guide
 
@@ -29,6 +30,12 @@ This build is designed to be hosted as a **static HTML site** on **IIS 10** at t
 - Light Green Hue
 - Yellow Hue
 - Orange Hue
+
+### Search shortcuts
+
+- Press `/` anywhere outside an input
+- Press `Ctrl + K` (or `Cmd + K`)
+- Click **Search** in the shared header
 
 ### Deep link examples
 

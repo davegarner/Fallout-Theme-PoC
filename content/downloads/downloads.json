@@ -4,7 +4,7 @@
     "url": "/assets/downloads/field-manual.pdf",
     "type": "PDF",
     "size": "1.7 KB",
-    "sha256": "8dd92b0378efcafddc46b7f1fd7b97e7059a76e798634e7e09dafbed91ddd950",
+    "sha256": "79b7f56875712bc043fb28b8d2d1cf8396a50f272e111b51f6cc89b3352095f6",
     "notes": "Sample field manual document for demonstration."
   },
   {
@@ -12,7 +12,7 @@
     "url": "/assets/downloads/terminal-assets.zip",
     "type": "ZIP",
     "size": "15.2 KB",
-    "sha256": "602db491c30ae9d2410b11614d34441b71ce113fe4cfa91cd0f160551bbae3a9",
+    "sha256": "46e93629e1a0106d7857c2e38146d8a7e24ca0212c561147a6a4d2207450616a",
     "notes": "Bundled sample assets archive including a text file and image."
   },
   {

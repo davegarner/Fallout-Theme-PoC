@@ -7,6 +7,7 @@ Responsive tuning has been applied to improve the mobile experience.
 - Navigation collapses into a menu on narrow screens.
 - Cards stack vertically for easy thumb navigation.
 - Modal windows respect the viewport and scroll internally.
+- Search remains available from the shared header on mobile.
 
 > Mobile readability is now prioritized without changing the desktop CRT feel.
 
@@ -17,5 +18,6 @@ Responsive tuning has been applied to improve the mobile experience.
 | Card layout | Tight at 360px | Single-column stack |
 | Menu | Always open | Toggle-driven |
 | About panel | Page scroll | Internal modal scroll |
+| Search | Section-only | Global local index |
 
 Further tweaks can be made in `/assets/css/styles.css`.

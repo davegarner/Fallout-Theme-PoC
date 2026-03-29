@@ -1,4 +1,9 @@
-Vault Terminal Network - Static Site
+Vault Terminal Network - Static Site (v2)
+
+New in v2
+- Pip-Boy style SVG icons used across navigation, cards, and utilities.
+- Local client-side search across news, projects, about, downloads, gallery, and contact content.
+- Search shortcuts: / and Ctrl+K (Cmd+K on macOS keyboards).
 
 Hosting target
 - IIS 10 at the site root on Windows Server 2025.
@@ -12,6 +17,7 @@ How it works
   /projects/index.html#item=reactor-retrofit
   /about/index.html#about
   /tools/gallery/index.html#gallery=vault-poster
+- Local search is assembled in the browser by fetching the JSON indexes and Markdown files.
 
 Editing content
 - News index: /content/news/news.json
@@ -32,3 +38,4 @@ Customization ideas
 - Replace the sample downloads in /assets/downloads.
 - Update the PGP block in /content/contact.md.
 - Adjust colors in /assets/css/styles.css or add more themes.
+- Update SVG icon markup in /partials/header.html and /assets/js/app.js if you want different icon shapes.

@@ -6,7 +6,7 @@
 
 ## Objective
 
-Outer Gate Sensors is part of the terminal demo archive. This sample entry shows how you can maintain project details in Markdown and render them inside a terminal-style modal.
+Outer Gate Sensors is part of the terminal demo archive. This sample entry shows how you can maintain project details in Markdown and render them inside a terminal-style modal. It is also indexed by the shared local search.
 
 ## Scope
 
@@ -19,6 +19,7 @@ Outer Gate Sensors is part of the terminal demo archive. This sample entry shows
 1. Archive entry created.
 2. Metadata added to `projects.json`.
 3. Record verified in modal view.
+4. Search result verified from the shared header.
 
 ## Risk / Notes
 

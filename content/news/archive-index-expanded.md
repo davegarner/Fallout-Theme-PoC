@@ -13,7 +13,7 @@ The archive format now supports richer Markdown authoring for operators who need
 
 ## Why this matters
 
-Markdown keeps content changes **simple**, **traceable**, and **portable**.
+Markdown keeps content changes **simple**, **traceable**, and **portable**. The same content is also searchable through the new local index.
 
 ```json
 {
@@ -27,3 +27,4 @@ Markdown keeps content changes **simple**, **traceable**, and **portable**.
 1. Add or edit a `.md` file in the correct content folder.
 2. Add the entry to the corresponding JSON index.
 3. Reload the page and verify the modal output.
+4. Use the shared search to confirm the new content is discoverable.

@@ -35,4 +35,4 @@ mQENBGPlaceholderBCADJv7J9b0x...
 
 For sensitive material, encrypt with the public key above before sending.
 
-> Tip: because this page is Markdown, you can maintain it without touching the layout code.
+> Tip: because this page is Markdown, you can maintain it without touching the layout code. It is also indexed by the local search engine.
